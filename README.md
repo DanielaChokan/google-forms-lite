@@ -6,11 +6,13 @@ The project is implemented as a monorepo with two workspaces:
  
 
 ## Project structure
+```
 root 
 │── client # React application 
 │── server # GraphQL API 
 │── package.json 
 │── README.md
+```
 
 
 ## Installation
