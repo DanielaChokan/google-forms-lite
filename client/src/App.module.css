@@ -1,0 +1,103 @@
+.appShell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(103, 58, 183, 0.12), transparent 28%),
+    radial-gradient(circle at 95% 12%, rgba(66, 133, 244, 0.12), transparent 26%),
+    linear-gradient(180deg, #f1f3f4 0%, #eceff3 100%);
+  color: #202124;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.25rem;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #e1e4ea;
+  backdrop-filter: blur(8px);
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 800;
+  background: linear-gradient(135deg, #673ab7, #7e57c2);
+  box-shadow: 0 6px 12px rgba(103, 58, 183, 0.28);
+}
+
+.brandName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.navLinks {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.navLink,
+.navCta {
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.95rem;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.navLink {
+  color: #5f6368;
+  background: #f7f8fa;
+  border: 1px solid #e1e5eb;
+}
+
+.navLink:hover {
+  background: #eff1f5;
+}
+
+.navCta {
+  color: #fff;
+  background: linear-gradient(135deg, #673ab7, #7e57c2);
+  box-shadow: 0 8px 16px rgba(103, 58, 183, 0.24);
+}
+
+.navCta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(103, 58, 183, 0.28);
+}
+
+.pageWrap {
+  padding: 1.2rem 1rem 2rem;
+}
+
+@media (max-width: 680px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .navLinks {
+    width: 100%;
+  }
+
+  .navLink,
+  .navCta {
+    text-align: center;
+    flex: 1;
+  }
+}
